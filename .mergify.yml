@@ -1,0 +1,2 @@
+merge_protections_settings: {auto_merge_conditions: ["author = mergify[bot]", "head ~= ^mergify/bp/"]}
+merge_protections: [{name: ci, if: true, success_conditions: ["check-success = ci"]}]

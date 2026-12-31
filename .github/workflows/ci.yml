@@ -1,0 +1,1 @@
+{name: ci, on: [pull_request], jobs: {ci: {runs-on: ubuntu-latest, steps: [{run: echo ok}]}}}
